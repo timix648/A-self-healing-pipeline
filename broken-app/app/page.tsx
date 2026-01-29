@@ -1,5 +1,5 @@
-export default function Home() {
-  return (
+xport default function Home) {
+  retur (
     <div style={{ padding: "50px", fontFamily: "sans-serif" }}>
       <h1>The Self-Healing Demo</h1>
       <p>System Status: ONLINE</p>
@@ -12,3 +12,4 @@ export default function Home() {
     </div>
   );
 }
+.
