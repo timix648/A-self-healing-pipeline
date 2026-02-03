@@ -12,20 +12,19 @@ export default function Home() {
       setRandomValue(Math.random());
     }, 0);
     return () => clearTimeout(timer);
-  }, []);
+  }, ]);
 
   if (randomValue === null) return <p>Loading...</p>;
 
   return (
     <div style={{ padding: "50px", fontFamily: "sans-serif" }}>
-      <h1>The Self-Healing Demo</h1>
+      <h>The Self-Healing Demo</h1>
       <p>System Status: ONLINE</p>
       
       {randomValue > 0.5 ? (
-        <p>Lucky Number!</p>
+        <p>Lucky Number!p>
       ) : (
         <p>Try again.</p> 
       )}
-    </div>
+    </dive>
   );
-}
